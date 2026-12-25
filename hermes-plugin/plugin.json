@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fanlinewire-fanduel-odds",
+  "version": "1.0.0",
+  "description": "FanDuel odds API for Hermes Agent: live and pre-match FanDuel odds, price moves and player props through FanLine Wire's hosted MCP server. Read-only odds tools. Works without a key.",
+  "author": {
+    "name": "FanLine Wire",
+    "email": "support@fanlinewire.com",
+    "url": "https://fanlinewire.com"
+  },
+  "homepage": "https://fanlinewire.com/fanduel-odds-api",
+  "repository": "https://github.com/Fanlinewire/fanlinewire-mcp",
+  "license": "MIT",
+  "keywords": [
+    "fanduel-odds",
+    "fanduel-odds-api",
+    "fanduel-api",
+    "sports-betting-odds",
+    "live-odds",
+    "player-props",
+    "nfl-odds",
+    "nba-odds",
+    "sports-data",
+    "mcp",
+    "fanlinewire"
+  ]
+}
