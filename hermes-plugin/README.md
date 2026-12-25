@@ -1,6 +1,6 @@
 # FanDuel Odds API for Hermes Agent, by FanLine Wire
 
-Get live and pre-match FanDuel odds in Hermes. Start with no account and no key: see which FanDuel markets are moving, recent price drops and how many markets are open in each sport. Add a free key, sent by email, to open the full FanDuel odds board: moneylines, spreads, totals, alternate lines and player props for every NFL, college football, NBA and men's college basketball game, plus prices for every other sport FanDuel lists.
+Get live and pre-match FanDuel odds in Hermes. Start with no account and no key: see which FanDuel markets are moving, recent price drops and how many markets are open in each sport. Add a free key, sent by email, to open the full FanDuel odds board: moneylines, spreads, totals, alternate lines and player props for every NFL, college football, NBA and men's college basketball game, plus named prices and lines for soccer, tennis, hockey and every other sport FanDuel lists.
 
 The data comes from the [FanLine Wire FanDuel odds API](https://fanlinewire.com/fanduel-odds-api) through its hosted MCP server. FanLine Wire is an independent service and is not affiliated with or endorsed by FanDuel. It places no bets. Odds are information for adults (18+), not betting advice.
 
@@ -26,7 +26,7 @@ With your own key:
 | | Without a key | With your own free key |
 | --- | --- | --- |
 | What you see | The 20 or so markets that changed most recently, the last 12 price drops, and market counts | All of that, plus the full board |
-| Detail | Fixture, market and American price. Price drops name the side; other prices carry FanDuel's selection id. No lines | Team and player names, lines, American and decimal prices for NFL, NCAAF, NBA and NCAAB. Other sports: prices with selection ids |
+| Detail | Fixture, market and American price. Team or player name, line and American price for the markets that just changed | Names, lines, American and decimal prices for every sport, plus player props and alternate lines for NFL, NCAAF, NBA and NCAAB |
 | Allowance | 5 calls a minute, 42 an hour, 1,000 a day, **shared by all Hermes users** | 100 board requests a day (20 a minute), just for you |
 | Sign-up | None | Email only, no card |
 

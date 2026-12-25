@@ -31,13 +31,13 @@ The allowance is small and shared, so use as few calls as possible.
 
 These read only the 20 or so markets that changed most recently. A game that is missing is not closed; it just has not moved. Do not search again for it: tell the user the full board needs their own free key, and offer one.
 
-Price drops name the side (`outcome`) but not the line. The other prices carry a FanDuel `selection_id`, with no team name and no line. Say the side is not given. Never guess it, and do not work it out from the prices or from ids that repeat across games.
+Each price names its side (`name`) and gives the line (`handicap`, 0 when the market has no line). Price drops name the side (`outcome`) but not the line. If a name is null, say the side is not given. Never guess it.
 
 ## Full Board
 
 1. NFL, college football, NBA, men's college basketball: `mcp__fanlinewire__list_games` with `league` (and `team` if known) for the `event_id`, then `mcp__fanlinewire__get_game_odds`. To compare every game in a league, skip the first step and pass `league`.
 2. Always narrow `get_game_odds`: `category` (`moneyline`, `spread`, `total`, `player_prop` and others), `period` (`game`, `1h`, `1q` and others), `search` for a player or stat. A player's main line is named like `Jayson Tatum - Points`, so search for that exact form first.
-3. Any other sport: `mcp__fanlinewire__get_full_board` with `sport` or `event`. Its prices have selection ids only, so the rule above about not guessing sides applies.
+3. Any other sport: `mcp__fanlinewire__get_full_board` with `sport` or `event`. Each price has the side's `name` and its line in `handicap` (0 when the market has none).
 4. More rows: repeat with `offset` set to `next_offset`. Each page uses one request of the user's plan (100 a day on Free).
 
 `state` is `nj` unless the user is in Kansas (`ks`) or Colorado (`co`).
